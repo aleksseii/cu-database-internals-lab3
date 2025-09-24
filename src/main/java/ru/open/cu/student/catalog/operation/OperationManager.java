@@ -4,8 +4,8 @@ import java.util.List;
 
 public interface OperationManager {
 
-    void insert(String schemaName, String tableName, List<Object> values);
+    void insert(String tableName, List<Object> values);
 
-    List<Object> select(String schemaName, String tableName, List<String> columnNames);
+    List<Object> select(String tableName, List<String> columnNames);
 
 }

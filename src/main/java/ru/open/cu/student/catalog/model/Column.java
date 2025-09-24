@@ -8,15 +8,13 @@ public class Column {
     private final int position;
     private final DataType type;
     private final boolean nullable;
-    private final Object defaultValue;
 
-    public Column(String name, int tableOid, int position, DataType type, boolean nullable, Object defaultValue) {
+    public Column(String name, int tableOid, int position, DataType type, boolean nullable) {
         this.name = name;
         this.tableOid = tableOid;
         this.position = position;
         this.type = type;
         this.nullable = nullable;
-        this.defaultValue = defaultValue;
     }
 
     public String getName() { return name; }
@@ -24,5 +22,4 @@ public class Column {
     public int getPosition() { return position; }
     public DataType getType() { return type; }
     public boolean isNullable() { return nullable; }
-    public Object getDefaultValue() { return defaultValue; }
 }

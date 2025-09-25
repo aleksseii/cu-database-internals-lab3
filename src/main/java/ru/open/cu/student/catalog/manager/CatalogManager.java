@@ -13,4 +13,6 @@ public interface CatalogManager {
 
     ColumnDefinition getColumn(TableDefinition table, String columnName);
 
+    List<TableDefinition> listTables();
+
 }
